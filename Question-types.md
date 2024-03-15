@@ -1,10 +1,10 @@
 There are several question types you can use in your quizzes, and contributing new question types is also easy. 
 
-# Existing question types
+## Existing question types
 
 The examples on this page don't utilize any of the advanced formatting options (Markdown, LaTeX, etc), but they are nevertheless supported by each question type.
 
-## Flashcard
+### Flashcard
 
 There is a question and the user must answer it (in their head). Once the user is done, they can reveal the answer and decide whether the answer they thought of in their head is the same as the revealed (correct) answer.
 
@@ -16,7 +16,7 @@ There is a question and the user must answer it (in their head). Once the user i
 }
 ```
 
-## Multiple choice
+### Multiple choice
 
 The user is presented with a question and a list of possible answers. The user must select all of the correct and none of the incorrect answers.
 
@@ -43,7 +43,7 @@ There must be at least one answer, but there is no upper limit. There are also n
 }
 ```
 
-## Single choice
+### Single choice
 
 The user is presented with a question and a list of possible answers. The user must select the correct answer.
 
@@ -70,7 +70,7 @@ There must be exactly one correct answer, but there is no limit on the number of
 }
 ```
 
-# Creating a new question type
+## Creating a new question type
 
 - First, you have to implement the new question type within `src/logic-impl/types`.
   - The various classes within `src/logic-impl/types/common` may help you.
